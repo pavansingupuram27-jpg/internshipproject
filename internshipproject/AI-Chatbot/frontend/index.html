@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI-Powered Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">Internship Project</p>
+          <h1>AI-Powered Chatbot</h1>
+        </div>
+        <div class="header-actions">
+          <button id="theme-toggle" class="icon-button" title="Toggle dark mode">🌙</button>
+          <button id="export-button" class="icon-button" title="Export conversation">⬇️</button>
+          <button id="clear-button" class="icon-button" title="Clear chat">🗑️</button>
+        </div>
+      </header>
+
+      <main class="chat-card">
+        <section id="messages" class="messages" aria-live="polite"></section>
+
+        <div id="typing-indicator" class="typing-indicator hidden" aria-label="typing indicator">
+          <span></span><span></span><span></span>
+        </div>
+
+        <form id="chat-form" class="composer">
+          <input
+            id="message-input"
+            type="text"
+            placeholder="Ask about support, refunds, shipping, or hours..."
+            autocomplete="off"
+            maxlength="500"
+          />
+          <button id="send-button" type="submit">Send</button>
+        </form>
+      </main>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
